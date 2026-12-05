@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лён и свет - ателье штор и расчёт стоимости онлайн</title>
+  <meta name="description" content="Шьём портьеры, тюль, римские и рулонные шторы на заказ. Живой расчёт стоимости и примерка ткани на эскизе окна.">
+
+  <meta property="og:title" content="Лён и свет - ателье штор с расчётом стоимости">
+  <meta property="og:description" content="Выберите ткань, оттенок и размеры окна, чтобы сразу увидеть цену пошива, карниза и монтажа.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/interior-living.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,600;0,700;1,400&family=PT+Mono&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="linen-bg" aria-hidden="true">
+    <defs>
+      <pattern id="bg-linen-weave" width="12" height="12" patternUnits="userSpaceOnUse">
+        <path d="M0 3 H12 M0 9 H12 M3 0 V12 M9 0 V12" stroke="#2B2926" stroke-width="0.6" fill="none"></path>
+        <path d="M6 0 V12 M0 6 H12" stroke="#89726B" stroke-width="0.35" stroke-dasharray="2 2" fill="none"></path>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#bg-linen-weave)"></rect>
+  </svg>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" stroke="#2B2926" stroke-width="1.4"></rect>
+            <path d="M2 8 H26" stroke="#2B2926" stroke-width="1.2"></path>
+            <path d="M7 8 C7 15, 5 20, 4 25" stroke="#994224" stroke-width="1.5"></path>
+            <path d="M21 8 C21 15, 23 20, 24 25" stroke="#994224" stroke-width="1.5"></path>
+            <circle cx="14" cy="15" r="2.2" stroke="#576245" stroke-width="1.2"></circle>
+          </svg>
+          <span class="brand-title">Лён и свет</span>
+        </a>
+
+        <nav class="nav-links" id="site-nav" aria-label="Основная навигация">
+          <a href="#fabrics">Ткани</a>
+          <a href="#portfolio">Проекты</a>
+          <a href="#measure">Как шьём</a>
+          <a href="#faq">Вопросы</a>
+          <a href="#atelier">Ателье</a>
+        </nav>
+
+        <div class="header-right">
+          <a href="tel:+74957421830" class="header-phone tabular-nums">+7 (495) 742-18-30</a>
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-showcase">
+            <div class="hero-copy">
+              <p class="eyebrow">Ателье интерьерного текстиля · Москва</p>
+              <h1>Текстиль, который собирает свет и тишину комнаты</h1>
+              <p class="hero-lead">
+                Шьём портьеры, тюль, римские и рулонные шторы из европейского льна, бархата и плотного блэкаута. Меняйте ткань и оттенок справа - эскиз окна и цена обновятся сразу.
+              </p>
+            </div>
+
+            <figure class="window-figure">
+              <div class="window-canvas-wrap">
+                <svg id="window-illustration" viewBox="0 0 680 540" class="window-svg" role="img" aria-label="Иллюстрация окна с выбранными шторами">
+                  <defs>
+                    <pattern id="pat-linen" width="8" height="8" patternUnits="userSpaceOnUse">
+                      <path d="M0 2 H8 M0 6 H8 M2 0 V8 M6 0 V8" stroke="#1D1B19" stroke-opacity="0.12" stroke-width="0.6"></path>
+                    </pattern>
+                    <pattern id="pat-blackout" width="6" height="6" patternUnits="userSpaceOnUse">
+                      <path d="M0 0 L6 6 M6 0 L0 6" stroke="#1D1B19" stroke-opacity="0.14" stroke-width="0.6"></path>
+                    </pattern>
+                    <pattern id="pat-velvet" width="5" height="10" patternUnits="userSpaceOnUse">
+                      <line x1="2" y1="0" x2="2" y2="10" stroke="#1D1B19" stroke-opacity="0.16" stroke-width="1.2"></line>
+                      <line x1="4" y1="0" x2="4" y2="10" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="0.8"></line>
+                    </pattern>
+                    <pattern id="pat-voile" width="10" height="10" patternUnits="userSpaceOnUse">
+                      <path d="M0 5 H10 M5 0 V10" stroke="#1D1B19" stroke-opacity="0.07" stroke-width="0.5"></path>
+                    </pattern>
+                    <clipPath id="window-opening-clip">
+                      <rect x="135" y="74" width="410" height="346"></rect>
+                    </clipPath>
+                  </defs>
+
+                  <rect x="0" y="0" width="680" height="465" fill="#F8F3EE"></rect>
+                  <line x1="0" y1="36" x2="680" y2="36" stroke="#CBC6C1" stroke-width="1"></line>
+                  <line x1="0" y1="42" x2="680" y2="42" stroke="#DED9D4" stroke-width="0.75"></line>
+
+                  <rect x="0" y="465" width="680" height="75" fill="#EDE7E2"></rect>
+                  <rect x="0" y="454" width="680" height="11" fill="#E7E1DD" stroke="#CBC6C1" stroke-width="1"></rect>
+                  <line x1="85" y1="465" x2="40" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
+                  <line x1="210" y1="465" x2="185" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
+                  <line x1="340" y1="465" x2="340" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
+                  <line x1="470" y1="465" x2="495" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
+                  <line x1="595" y1="465" x2="640" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
+
+                  <rect x="122" y="62" width="436" height="368" fill="#EFEAE1" stroke="#494643" stroke-width="1.5"></rect>
+                  <rect x="135" y="74" width="410" height="346" fill="#FAF6EE" stroke="#7A7672" stroke-width="1"></rect>
+
+                  <g clip-path="url(#window-opening-clip)">
+                    <rect x="135" y="74" width="410" height="230" fill="#F2ECE1"></rect>
+                    <rect x="135" y="304" width="410" height="116" fill="#E6DFD3"></rect>
+                    <circle cx="215" cy="270" r="52" fill="#D5DACB"></circle>
+                    <circle cx="265" cy="285" r="38" fill="#C8CFBC"></circle>
+                    <circle cx="465" cy="278" r="46" fill="#D5DACB"></circle>
+                    <line x1="340" y1="74" x2="340" y2="420" stroke="#7A7672" stroke-width="2"></line>
+                    <line x1="135" y1="196" x2="545" y2="196" stroke="#7A7672" stroke-width="1.5"></line>
+                    <line x1="237" y1="74" x2="237" y2="420" stroke="#CBC6C1" stroke-width="1"></line>
+                    <line x1="443" y1="74" x2="443" y2="420" stroke="#CBC6C1" stroke-width="1"></line>
+                  </g>
+
+                  <rect x="110" y="420" width="460" height="14" fill="#E7E1DD" stroke="#494643" stroke-width="1.4"></rect>
+                  <rect x="118" y="434" width="444" height="7" fill="#DED9D4" stroke="#7A7672" stroke-width="0.9"></rect>
+
+                  <g id="windowsill-vase" transform="translate(476, 362)">
+                    <path d="M12 58 L28 58 L32 34 C32 24, 24 20, 23 16 L23 8 L17 8 L17 16 C16 20, 8 24, 8 34 Z" fill="#C9B391" stroke="#494643" stroke-width="1.2"></path>
+                    <path d="M20 8 C18 -6, 10 -18, 2 -24" stroke="#576245" stroke-width="1.3" fill="none"></path>
+                    <path d="M20 8 C23 -8, 32 -16, 40 -20" stroke="#576245" stroke-width="1.3" fill="none"></path>
+                    <ellipse cx="10" cy="-14" rx="5" ry="2.2" transform="rotate(-35 10 -14)" fill="#606C4E"></ellipse>
+                    <ellipse cx="3" cy="-23" rx="4.5" ry="2" transform="rotate(-20 3 -23)" fill="#606C4E"></ellipse>
+                    <ellipse cx="31" cy="-12" rx="5" ry="2.2" transform="rotate(30 31 -12)" fill="#606C4E"></ellipse>
+                    <ellipse cx="39" cy="-19" rx="4.5" ry="2" transform="rotate(20 39 -19)" fill="#606C4E"></ellipse>
+                  </g>
+
+                  <g id="svg-mounting"></g>
+                  <g id="svg-curtains"></g>
+                </svg>
+              </div>
+
+              <figcaption class="window-caption-bar">
+                <span id="illustration-caption">Шторы · Лён «Небелёный песок» · Сборка 2× · 260 × 275 см</span>
+                <span id="illustration-area" class="window-area tabular-nums">7.15 м²</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <aside class="calc-panel" aria-label="Калькулятор стоимости штор">
+            <div class="calc-head">
+              <h2>Расчёт стоимости</h2>
+              <span class="calc-lead-time" id="lead-time-label">Срок пошива 7-10 дней</span>
+            </div>
+
+            <div class="product-tabs" id="product-tabs" role="tablist" aria-label="Тип изделия"></div>
+
+            <div class="dims-grid">
+              <label class="input-group">
+                <span class="field-label">Ширина, см</span>
+                <input id="input-width" class="text-input tabular-nums" type="number" min="60" max="600" step="5" value="260">
+              </label>
+              <label class="input-group">
+                <span class="field-label">Высота, см</span>
+                <input id="input-height" class="text-input tabular-nums" type="number" min="80" max="450" step="5" value="275">
+              </label>
+              <div class="input-group">
+                <span class="field-label">Окон</span>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" id="qty-minus" aria-label="Уменьшить количество окон">-</button>
+                  <span class="stepper-value tabular-nums" id="qty-value">1</span>
+                  <button type="button" class="stepper-btn" id="qty-plus" aria-label="Увеличить количество окон">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-block">
+              <div class="block-label-row">
+                <span class="field-label">Ткань и оттенок</span>
+                <span class="field-note" id="selected-fabric-label">Лён · Небелёный песок</span>
+              </div>
+              <div class="swatches-grid" id="fabric-swatches-grid"></div>
+            </div>
+
+            <div id="draped-controls" class="calc-block">
+              <div class="block-label-row">
+                <span class="field-label">Сборка</span>
+                <span class="field-note" id="fullness-note">Классическая складка</span>
+              </div>
+              <div class="choice-grid-3" id="fullness-group"></div>
+
+              <div class="block-label-row" style="margin-top: 8px;">
+                <span class="field-label">Тип верха</span>
+                <span class="field-note" id="header-note">Шторная лента</span>
+              </div>
+              <div class="choice-grid-3" id="header-group"></div>
+
+              <div class="block-label-row" style="margin-top: 8px;">
+                <span class="field-label">Карниз</span>
+              </div>
+              <div class="choice-grid-3" id="cornice-group"></div>
+            </div>
+
+            <div id="flat-controls" class="calc-block" hidden>
+              <div class="block-label-row">
+                <span class="field-label">Крепление</span>
+              </div>
+              <div class="choice-grid-3" id="shade-mount-group"></div>
+
+              <div class="block-label-row" style="margin-top: 8px;">
+                <span class="field-label">Управление</span>
+              </div>
+              <div class="choice-grid-2" id="shade-control-group"></div>
+            </div>
+
+            <div class="check-list">
+              <label class="check-row">
+                <input id="include-measure" type="checkbox" checked>
+                <span id="label-measure">Бесплатный выезд замерщика с образцами</span>
+              </label>
+              <label class="check-row">
+                <input id="include-install" type="checkbox" checked>
+                <span id="label-install">Выездной монтаж и отпаривание (+3 500 ₽ за окно)</span>
+              </label>
+            </div>
+
+            <div class="breakdown">
+              <div class="breakdown-row">
+                <span class="breakdown-name">Ткань (<span id="meters-label" class="tabular-nums">5.2 м</span>)</span>
+                <span class="breakdown-val tabular-nums" id="price-fabric">15 080 ₽</span>
+              </div>
+              <div class="breakdown-row">
+                <span class="breakdown-name">Пошив</span>
+                <span class="breakdown-val tabular-nums" id="price-sewing">7 810 ₽</span>
+              </div>
+              <div class="breakdown-row">
+                <span class="breakdown-name">Фурнитура и карниз</span>
+                <span class="breakdown-val tabular-nums" id="price-hardware">4 600 ₽</span>
+              </div>
+              <div class="breakdown-row">
+                <span class="breakdown-name">Монтаж</span>
+                <span class="breakdown-val tabular-nums" id="price-install">3 500 ₽</span>
+              </div>
+
+              <div class="total-row">
+                <span class="total-label">Итого</span>
+                <span class="total-price tabular-nums" id="price-total">30 990 ₽</span>
+              </div>
+            </div>
+
+            <div class="calc-block">
+              <button type="button" class="btn-primary" id="submit-calc-btn">Отправить расчёт</button>
+              <p class="calc-caption">Нажмите, чтобы увидеть, в каком виде расчёт с размерами приходит мастеру в Telegram.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="fabrics" class="section section-paper">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Материалы</p>
+              <h2>Четыре базовые ткани ателье</h2>
+            </div>
+            <p class="section-sub">Мы работаем с тканями без синтетического глянца. Привозим эти же лоскуты на замер, чтобы вы оценили оттенок при вашем освещении.</p>
+          </div>
+
+          <div class="fabrics-catalog" id="fabrics-catalog"></div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Примеры работ</p>
+              <h2>Реализованные окна с точными расчётами</h2>
+            </div>
+            <p class="section-sub">Под каждым проектом указаны реальные размеры и итоговая стоимость под ключ с тканью, пошивом и навеской.</p>
+          </div>
+
+          <div class="portfolio-grid">
+            <article class="portfolio-card">
+              <div class="portfolio-img-wrap">
+                <img src="assets/interior-living.jpg" alt="Гостиная с песчаным льном и молочной вуалью" loading="lazy">
+              </div>
+              <div class="portfolio-body">
+                <div class="portfolio-meta">Гостиная · Шторы + тюль</div>
+                <h3>Песчаный лён и молочная вуаль на скрытом профиле</h3>
+                <p>Задача была оставить максимум утреннего света, но смягчить пустую стену и закрыть окно вечером.</p>
+                <div class="portfolio-footer">
+                  <span>320 × 280 см</span>
+                  <span>41 800 ₽ под ключ</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-img-wrap">
+                <img src="assets/interior-bedroom.jpg" alt="Спальня с плотными портьерами блэкаут графитового оттенка" loading="lazy">
+              </div>
+              <div class="portfolio-body">
+                <div class="portfolio-meta">Спальня · Блэкаут</div>
+                <h3>Матовый блэкаут в цвете тёплый графит</h3>
+                <p>Трёхслойная ткань в пол с глубокой складкой 2.5× полностью отсекает свет уличных фонарей и утреннее солнце.</p>
+                <div class="portfolio-footer">
+                  <span>260 × 275 см</span>
+                  <span>35 400 ₽ под ключ</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="portfolio-card">
+              <div class="portfolio-img-wrap">
+                <img src="assets/interior-roman.jpg" alt="Столовая с римской шторой изо льна оливкового оттенка" loading="lazy">
+              </div>
+              <div class="portfolio-body">
+                <div class="portfolio-meta">Кухня-столовая · Римская штора</div>
+                <h3>Римская штора из оливкового льна на проём</h3>
+                <p>Ткань собирается ровными горизонтальными складками над обеденным столом и легко снимается с липучки для стирки.</p>
+                <div class="portfolio-footer">
+                  <span>160 × 180 см</span>
+                  <span>19 200 ₽ под ключ</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="measure" class="section section-paper">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Порядок работы</p>
+              <h2>От первого расчёта до отпаренных штор</h2>
+            </div>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-item">
+              <span class="step-num">01</span>
+              <h3>Предварительный расчёт</h3>
+              <p>Вы прикидываете цену на сайте и отправляете параметры мастеру, чтобы сразу понимать комфортный бюджет.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">02</span>
+              <h3>Выезд с образцами</h3>
+              <p>Дизайнер-замерщик приезжает в удобный день, прикладывает ткани к вашим стенам и снимает точные размеры с точностью до миллиметра.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">03</span>
+              <h3>Пошив в ателье</h3>
+              <p>Отшиваем заказ за 7-10 дней: проверяем ровность строчки, совпадение высоты полотен и обрабатываем низ утяжелителем.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">04</span>
+              <h3>Монтаж и отпаривание</h3>
+              <p>Устанавливаем карниз, навешиваем шторы, формируем складки и отпариваем ткань прямо на окне.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Вопросы и ответы</p>
+              <h2>Что обычно спрашивают перед замером</h2>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Насколько точен онлайн-калькулятор?</summary>
+              <p>Он считает по действующим ценам ателье на ткань, пошив и фурнитуру. После точного замера на месте сумма может измениться только если изменятся реальные размеры окна или вы выберете другую ткань.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Что делать, если я не знаю точные размеры карниза?</summary>
+              <p>Для предварительного расчёта достаточно измерить ширину проёма и высоту от потолка до пола обычной рулеткой. Точные замеры с учётом подоконника и радиаторов мы сделаем сами.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Можно ли заказать только шторы без карниза и монтажа?</summary>
+              <p>Да, снимите галочку монтажа в калькуляторе или укажите это при общении с мастером. Мы отошьём полотна под ваш существующий профиль или карниз.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Усядет ли натуральный лён после первой стирки?</summary>
+              <p>Мы используем уже умягчённый и декотированный лён, который прошёл термоусадку на фабрике, и дополнительно пропариваем ткань перед раскроем. При бережной стирке на 30 градусах размер сохраняется.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="atelier" class="section section-paper">
+        <div class="container atelier-grid">
+          <div class="atelier-card">
+            <p class="eyebrow">Контакты ателье</p>
+            <h3>Шоурум «Лён и свет»</h3>
+            <dl class="contact-dl">
+              <div>
+                <dt>Телефон</dt>
+                <dd><a href="tel:+74957421830">+7 (495) 742-18-30</a></dd>
+              </div>
+              <div>
+                <dt>Адрес</dt>
+                <dd>Столярный переулок, 3, корп. 2</dd>
+              </div>
+              <div>
+                <dt>Время работы</dt>
+                <dd>Ежедневно с 10:00 до 20:00</dd>
+              </div>
+              <div>
+                <dt>Срок пошива</dt>
+                <dd>7-10 рабочих дней</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="demo-box">
+            <span class="demo-badge">Демо-проект для портфолио</span>
+            <h3>Нужен такой же сайт с расчётом под ваш бизнес?</h3>
+            <p>
+              «Лён и свет» - выдуманное ателье. Этот сайт сделан как живой пример того, как можно заменить ручные расчёты и долгие переписки с клиентами: калькулятор наглядно показывает покупателю, из чего складывается цена, а заявка сразу приходит владельцу бизнеса в Telegram со всеми размерами, материалами и суммой.
+            </p>
+            <div class="demo-actions">
+              <a href="https://t.me/volchw" target="_blank" rel="noopener noreferrer" class="btn-secondary">Написать разработчику (@volchw)</a>
+              <a href="https://github.com/Pharmacis1/len-i-svet" target="_blank" rel="noopener noreferrer" class="btn-secondary">Код на GitHub</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Ателье «Лён и свет» · Демонстрационный проект · 2026</span>
+        <span>Разработка сайтов с расчётом стоимости: <a href="https://t.me/volchw" target="_blank" rel="noopener noreferrer">@volchw</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="lead-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">Предпросмотр интеграции с ботом</p>
+          <h3 id="modal-title">Вот так заявка придёт в Telegram владельцу</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">&times;</button>
+      </div>
+
+      <div class="modal-inputs">
+        <label class="input-group">
+          <span class="field-label">Имя клиента (для примера)</span>
+          <input id="lead-name" class="text-input" type="text" placeholder="Анна">
+        </label>
+        <label class="input-group">
+          <span class="field-label">Телефон или Telegram</span>
+          <input id="lead-phone" class="text-input" type="text" placeholder="+7 999 123-45-67">
+        </label>
+      </div>
+
+      <div class="tg-preview">
+        <div class="tg-preview-top">
+          <span>Бот ателье «Лён и свет»</span>
+          <span>Новая заявка</span>
+        </div>
+        <pre class="tg-message" id="tg-message"></pre>
+      </div>
+
+      <p class="calc-caption">
+        В демо-версии заявка никуда не отправляется. Для вашего реального бизнеса мы подключим этот расчёт напрямую к вашему Telegram-боту или в CRM.
+      </p>
+
+      <div class="modal-footer-actions">
+        <button type="button" class="btn-secondary" id="copy-lead-btn">Скопировать текст расчёта</button>
+        <a href="https://t.me/volchw" target="_blank" rel="noopener noreferrer" class="btn-secondary">Обсудить такой сайт в Telegram</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
