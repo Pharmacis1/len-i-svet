@@ -11,8 +11,8 @@ window.ATELIER_CONFIG = {
     address: 'Столярный переулок, 3, корп. 2 (шоурум по записи)',
     hours: 'Ежедневно с 10:00 до 20:00',
     leadTime: '7-10 дней',
-    developerTelegram: '@volchw',
-    developerTelegramUrl: 'https://t.me/volchw',
+    developerTelegram: '@an_stelmakh',
+    developerTelegramUrl: 'https://t.me/an_stelmakh',
     developerGithubUrl: 'https://github.com/Pharmacis1/len-i-svet'
   },
 
