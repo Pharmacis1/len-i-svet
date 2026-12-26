@@ -67,6 +67,7 @@ window.ATELIER_CONFIG = {
       textureClass: 'swatch-linen',
       svgPattern: 'url(#pat-linen)',
       opacity: 0.96,
+      lightBlock: 0.58,
       composition: '100% европейский умягчённый лён, 240 г/м²',
       description: 'Дышащая фактурная ткань с живой складкой. Мягко рассеивает дневной свет.',
       colors: [
@@ -83,6 +84,7 @@ window.ATELIER_CONFIG = {
       textureClass: 'swatch-blackout',
       svgPattern: 'url(#pat-blackout)',
       opacity: 1.0,
+      lightBlock: 0.98,
       composition: 'Трёхслойное переплетение, 320 г/м², затемнение до 98%',
       description: 'Плотная матовая ткань без синтетического блеска для спальни и детской.',
       colors: [
@@ -99,6 +101,7 @@ window.ATELIER_CONFIG = {
       textureClass: 'swatch-velvet',
       svgPattern: 'url(#pat-velvet)',
       opacity: 1.0,
+      lightBlock: 0.88,
       composition: 'Матовый хлопковый бархат, 390 г/м²',
       description: 'Глубокие тени в складках, приглушает шум с улицы и согревает интерьер.',
       colors: [
@@ -115,6 +118,7 @@ window.ATELIER_CONFIG = {
       textureClass: 'swatch-voile',
       svgPattern: 'url(#pat-voile)',
       opacity: 0.62,
+      lightBlock: 0.22,
       composition: 'Тонкая матовая вуаль, 75 г/м²',
       description: 'Невесомое полотно, которое сохраняет приватность днём и пропускает воздух.',
       colors: [
@@ -165,5 +169,115 @@ window.ATELIER_CONFIG = {
     measureLabel: 'Бесплатный выезд замерщика с образцами',
     installPrice: 3500,
     installLabel: 'Выездной монтаж и отпаривание'
+  },
+
+  tulleLayer: {
+    fabricId: 'voile',
+    colorName: 'Молочный',
+    colorHex: '#F3EDE2',
+    fullness: 2,
+    dualTrackUpgrade: 1800
+  },
+
+  scenePresets: {
+    lighting: [
+      { id: 'day', label: 'День' },
+      { id: 'sunset', label: 'Закат' },
+      { id: 'night', label: 'Вечер' }
+    ],
+    walls: {
+      linen: {
+        id: 'linen',
+        label: 'Тёплый лён',
+        wall: '#F8F3EE',
+        floor: '#EDE7E2',
+        baseboard: '#E7E1DD',
+        moulding: '#CBC6C1',
+        mouldingLight: '#DED9D4'
+      },
+      ivory: {
+        id: 'ivory',
+        label: 'Слоновая кость',
+        wall: '#EFE8DC',
+        floor: '#E3DACB',
+        baseboard: '#DBD1C0',
+        moulding: '#C3B8A6',
+        mouldingLight: '#D5CBB9'
+      },
+      sage: {
+        id: 'sage',
+        label: 'Шалфей',
+        wall: '#E2E7DC',
+        floor: '#D9DFD3',
+        baseboard: '#D1D8CA',
+        moulding: '#B5BFB0',
+        mouldingLight: '#C7CFC2'
+      },
+      graphite: {
+        id: 'graphite',
+        label: 'Графит',
+        wall: '#474440',
+        floor: '#5E5953',
+        baseboard: '#54504B',
+        moulding: '#6D6862',
+        mouldingLight: '#5C5853'
+      }
+    }
+  },
+
+  roomPresets: {
+    living: {
+      id: 'living',
+      label: 'Гостиная',
+      note: 'Шторы + тюль',
+      product: 'curtains',
+      width: 280,
+      height: 275,
+      qty: 1,
+      fabric: 'linen',
+      colorIndex: 0,
+      fullness: 2,
+      header: 'tape',
+      cornice: 'hidden',
+      withTulle: true,
+      lighting: 'day',
+      wall: 'linen',
+      closure: 28
+    },
+    bedroom: {
+      id: 'bedroom',
+      label: 'Спальня',
+      note: 'Блэкаут',
+      product: 'curtains',
+      width: 240,
+      height: 270,
+      qty: 1,
+      fabric: 'blackout',
+      colorIndex: 0,
+      fullness: 2.5,
+      header: 'tape',
+      cornice: 'graphite',
+      withTulle: false,
+      lighting: 'night',
+      wall: 'ivory',
+      closure: 84
+    },
+    kitchen: {
+      id: 'kitchen',
+      label: 'Кухня',
+      note: 'Римская',
+      product: 'roman',
+      width: 150,
+      height: 175,
+      qty: 1,
+      fabric: 'linen',
+      colorIndex: 2,
+      shadeMount: 'inside',
+      shadeControl: 'chain',
+      withTulle: false,
+      lighting: 'sunset',
+      wall: 'sage',
+      closure: 54
+    }
   }
 };

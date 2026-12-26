@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,600;0,700;1,400&family=PT+Mono&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261226b">
 </head>
 <body>
   <svg class="linen-bg" aria-hidden="true">
@@ -68,11 +68,11 @@
               <p class="eyebrow">Ателье интерьерного текстиля · Москва</p>
               <h1>Текстиль, который собирает свет и тишину комнаты</h1>
               <p class="hero-lead">
-                Шьём портьеры, тюль, римские и рулонные шторы из европейского льна, бархата и плотного блэкаута. Меняйте ткань и оттенок справа - эскиз окна и цена обновятся сразу.
+                Шьём портьеры, тюль, римские и рулонные шторы из европейского льна, бархата и плотного блэкаута. Меняйте ткань, свет за окном и положение штор - эскиз окна и расчёт обновятся сразу.
               </p>
             </div>
 
-            <figure class="window-figure">
+            <figure class="window-figure" id="window-figure">
               <div class="window-canvas-wrap">
                 <svg id="window-illustration" viewBox="0 0 680 540" class="window-svg" role="img" aria-label="Иллюстрация окна с выбранными шторами">
                   <defs>
@@ -89,37 +89,58 @@
                     <pattern id="pat-voile" width="10" height="10" patternUnits="userSpaceOnUse">
                       <path d="M0 5 H10 M5 0 V10" stroke="#1D1B19" stroke-opacity="0.07" stroke-width="0.5"></path>
                     </pattern>
+                    <linearGradient id="sky-day" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#DCE6EE"></stop>
+                      <stop offset="68%" stop-color="#EEF2EE"></stop>
+                      <stop offset="100%" stop-color="#F6F1E7"></stop>
+                    </linearGradient>
+                    <linearGradient id="sky-sunset" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#C98A70"></stop>
+                      <stop offset="52%" stop-color="#EBB584"></stop>
+                      <stop offset="100%" stop-color="#F7DFB4"></stop>
+                    </linearGradient>
+                    <linearGradient id="sky-night" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#1E283B"></stop>
+                      <stop offset="65%" stop-color="#2D3C54"></stop>
+                      <stop offset="100%" stop-color="#3E4D61"></stop>
+                    </linearGradient>
+                    <linearGradient id="sunbeam-grad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#FFF2CF" stop-opacity="0.45"></stop>
+                      <stop offset="100%" stop-color="#FFF2CF" stop-opacity="0.05"></stop>
+                    </linearGradient>
                     <clipPath id="window-opening-clip">
                       <rect x="135" y="74" width="410" height="346"></rect>
                     </clipPath>
                   </defs>
 
-                  <rect x="0" y="0" width="680" height="465" fill="#F8F3EE"></rect>
-                  <line x1="0" y1="36" x2="680" y2="36" stroke="#CBC6C1" stroke-width="1"></line>
-                  <line x1="0" y1="42" x2="680" y2="42" stroke="#DED9D4" stroke-width="0.75"></line>
+                  <rect id="svg-wall-bg" x="0" y="0" width="680" height="465" fill="#F8F3EE"></rect>
+                  <line id="svg-moulding-1" x1="0" y1="36" x2="680" y2="36" stroke="#CBC6C1" stroke-width="1"></line>
+                  <line id="svg-moulding-2" x1="0" y1="42" x2="680" y2="42" stroke="#DED9D4" stroke-width="0.75"></line>
 
-                  <rect x="0" y="465" width="680" height="75" fill="#EDE7E2"></rect>
-                  <rect x="0" y="454" width="680" height="11" fill="#E7E1DD" stroke="#CBC6C1" stroke-width="1"></rect>
-                  <line x1="85" y1="465" x2="40" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
-                  <line x1="210" y1="465" x2="185" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
-                  <line x1="340" y1="465" x2="340" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
-                  <line x1="470" y1="465" x2="495" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
-                  <line x1="595" y1="465" x2="640" y2="540" stroke="#CBC6C1" stroke-width="0.75"></line>
+                  <rect id="svg-floor-bg" x="0" y="465" width="680" height="75" fill="#EDE7E2"></rect>
+                  <rect id="svg-baseboard" x="0" y="454" width="680" height="11" fill="#E7E1DD" stroke="#CBC6C1" stroke-width="1"></rect>
+                  <g id="svg-floor-lines" stroke="#CBC6C1" stroke-width="0.75">
+                    <line x1="85" y1="465" x2="40" y2="540"></line>
+                    <line x1="210" y1="465" x2="185" y2="540"></line>
+                    <line x1="340" y1="465" x2="340" y2="540"></line>
+                    <line x1="470" y1="465" x2="495" y2="540"></line>
+                    <line x1="595" y1="465" x2="640" y2="540"></line>
+                  </g>
 
                   <rect x="122" y="62" width="436" height="368" fill="#EFEAE1" stroke="#494643" stroke-width="1.5"></rect>
                   <rect x="135" y="74" width="410" height="346" fill="#FAF6EE" stroke="#7A7672" stroke-width="1"></rect>
 
                   <g clip-path="url(#window-opening-clip)">
-                    <rect x="135" y="74" width="410" height="230" fill="#F2ECE1"></rect>
-                    <rect x="135" y="304" width="410" height="116" fill="#E6DFD3"></rect>
-                    <circle cx="215" cy="270" r="52" fill="#D5DACB"></circle>
-                    <circle cx="265" cy="285" r="38" fill="#C8CFBC"></circle>
-                    <circle cx="465" cy="278" r="46" fill="#D5DACB"></circle>
-                    <line x1="340" y1="74" x2="340" y2="420" stroke="#7A7672" stroke-width="2"></line>
-                    <line x1="135" y1="196" x2="545" y2="196" stroke="#7A7672" stroke-width="1.5"></line>
-                    <line x1="237" y1="74" x2="237" y2="420" stroke="#CBC6C1" stroke-width="1"></line>
-                    <line x1="443" y1="74" x2="443" y2="420" stroke="#CBC6C1" stroke-width="1"></line>
+                    <g id="svg-outside-scene"></g>
+                    <g id="svg-muntins">
+                      <line x1="340" y1="74" x2="340" y2="420" stroke="#7A7672" stroke-width="2"></line>
+                      <line x1="135" y1="196" x2="545" y2="196" stroke="#7A7672" stroke-width="1.5"></line>
+                      <line x1="237" y1="74" x2="237" y2="420" stroke="#CBC6C1" stroke-width="1"></line>
+                      <line x1="443" y1="74" x2="443" y2="420" stroke="#CBC6C1" stroke-width="1"></line>
+                    </g>
                   </g>
+
+                  <g id="svg-sunbeam" pointer-events="none"></g>
 
                   <rect x="110" y="420" width="460" height="14" fill="#E7E1DD" stroke="#494643" stroke-width="1.4"></rect>
                   <rect x="118" y="434" width="444" height="7" fill="#DED9D4" stroke="#7A7672" stroke-width="0.9"></rect>
@@ -134,14 +155,39 @@
                     <ellipse cx="39" cy="-19" rx="4.5" ry="2" transform="rotate(20 39 -19)" fill="#606C4E"></ellipse>
                   </g>
 
+                  <g id="svg-tulle-layer"></g>
                   <g id="svg-mounting"></g>
                   <g id="svg-curtains"></g>
+                  <rect id="svg-room-ambient" x="0" y="0" width="680" height="540" fill="#1C2230" opacity="0" pointer-events="none"></rect>
                 </svg>
+              </div>
+
+              <div class="scene-toolbar" aria-label="Настройки сцены на эскизе">
+                <div class="scene-control">
+                  <div class="scene-control-head">
+                    <label for="curtain-closure" class="field-label" id="closure-label">Положение штор</label>
+                    <span class="field-note tabular-nums" id="closure-value">28%</span>
+                  </div>
+                  <input type="range" id="curtain-closure" min="0" max="100" step="2" value="28">
+                </div>
+
+                <div class="scene-control">
+                  <span class="field-label">Свет за окном</span>
+                  <div class="scene-pills" id="scene-lighting-group" role="group" aria-label="Освещение за окном"></div>
+                </div>
+
+                <div class="scene-control">
+                  <span class="field-label">Цвет стены</span>
+                  <div class="wall-dots" id="scene-wall-group" role="group" aria-label="Цвет стены"></div>
+                </div>
               </div>
 
               <figcaption class="window-caption-bar">
                 <span id="illustration-caption">Шторы · Лён «Небелёный песок» · Сборка 2× · 260 × 275 см</span>
-                <span id="illustration-area" class="window-area tabular-nums">7.15 м²</span>
+                <span class="window-caption-meta">
+                  <span id="illustration-shade" class="window-shade-pill tabular-nums">Затемнение ~30%</span>
+                  <span id="illustration-area" class="window-area tabular-nums">7.15 м²</span>
+                </span>
               </figcaption>
             </figure>
           </div>
@@ -153,6 +199,8 @@
             </div>
 
             <div class="product-tabs" id="product-tabs" role="tablist" aria-label="Тип изделия"></div>
+
+            <div class="presets-bar" id="room-presets" aria-label="Готовые сценарии комнат"></div>
 
             <div class="dims-grid">
               <label class="input-group">
@@ -198,6 +246,13 @@
                 <span class="field-label">Карниз</span>
               </div>
               <div class="choice-grid-3" id="cornice-group"></div>
+
+              <div id="tulle-combo-wrap" class="combo-toggle-wrap">
+                <label class="check-row combo-check-row">
+                  <input id="include-tulle" type="checkbox">
+                  <span>Добавить молочный тюль вторым рядом (+двойной карниз)</span>
+                </label>
+              </div>
             </div>
 
             <div id="flat-controls" class="calc-block" hidden>
@@ -292,6 +347,7 @@
                   <span>320 × 280 см</span>
                   <span>41 800 ₽ под ключ</span>
                 </div>
+                <button type="button" class="btn-secondary portfolio-try-btn" data-preset="living">Загрузить в калькулятор</button>
               </div>
             </article>
 
@@ -307,6 +363,7 @@
                   <span>260 × 275 см</span>
                   <span>35 400 ₽ под ключ</span>
                 </div>
+                <button type="button" class="btn-secondary portfolio-try-btn" data-preset="bedroom">Загрузить в калькулятор</button>
               </div>
             </article>
 
@@ -322,6 +379,7 @@
                   <span>160 × 180 см</span>
                   <span>19 200 ₽ под ключ</span>
                 </div>
+                <button type="button" class="btn-secondary portfolio-try-btn" data-preset="kitchen">Загрузить в калькулятор</button>
               </div>
             </article>
           </div>
@@ -443,6 +501,17 @@
     </footer>
   </div>
 
+  <div class="mobile-sticky-bar" id="mobile-sticky-bar" hidden>
+    <div class="sticky-summary">
+      <span class="sticky-meta" id="sticky-meta">Шторы · Лён · 260×275 см</span>
+      <span class="sticky-price tabular-nums" id="sticky-price">30 990 ₽</span>
+    </div>
+    <div class="sticky-actions">
+      <button type="button" class="btn-secondary sticky-sketch-btn" id="sticky-sketch-btn">Эскиз</button>
+      <button type="button" class="btn-primary sticky-submit-btn" id="sticky-submit-btn">Заявка</button>
+    </div>
+  </div>
+
   <div class="modal-backdrop" id="lead-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="modal-card">
       <div class="modal-head">
@@ -483,7 +552,7 @@
     </div>
   </div>
 
-  <script src="config.js"></script>
-  <script src="app.js"></script>
+  <script src="config.js?v=20261226"></script>
+  <script src="app.js?v=20261226"></script>
 </body>
 </html>
